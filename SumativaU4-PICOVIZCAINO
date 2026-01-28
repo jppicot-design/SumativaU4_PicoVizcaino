@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Tienda Escolar - Michael Jackson</title>
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      margin: 0;
+      background: linear-gradient(135deg, #111, #444);
+      color: #fff;
+    }
+    header {
+      background: url('https://upload.wikimedia.org/wikipedia/commons/2/22/Michael_Jackson_1988.jpg') center/cover no-repeat;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 3em;
+      margin: 0;
+      text-shadow: 2px 2px 6px black;
+    }
+    header p {
+      font-size: 1.2em;
+      text-shadow: 1px 1px 4px black;
+    }
+    nav {
+      background: #000;
+      padding: 15px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+    }
+    nav a {
+      color: #ffd700;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1.1em;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #fff;
+    }
+    section {
+      padding: 30px;
+      background: rgba(0,0,0,0.7);
+      margin: 25px;
+      border-radius: 15px;
+      box-shadow: 0 0 15px rgba(255,215,0,0.4);
+      animation: fadeIn 1.2s ease;
+    }
+    h2 {
+      color: #ffd700;
+      font-size: 2em;
+    }
+    img {
+      max-width: 100%;
+      border-radius: 12px;
+      margin-top: 15px;
+      box-shadow: 0 0 10px black;
+    }
+    ul li {
+      margin: 8px 0;
+    }
+    iframe {
+      margin-top: 15px;
+      border-radius: 12px;
+      box-shadow: 0 0 15px black;
+    }
+    .volver {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 10px 20px;
+      background: #ffd700;
+      color: #000;
+      text-decoration: none;
+      border-radius: 25px;
+      font-weight: bold;
+      transition: transform 0.3s, background 0.3s;
+    }
+    .volver:hover {
+      background: #fff;
+      transform: scale(1.05);
+    }
+    footer {
+      background: #000;
+      color: #aaa;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+<header id="inicio" style="height:70vh; position:relative; overflow:hidden;">
+  <video autoplay muted loop playsinline style="position:absolute; top:50%; left:50%; min-width:100%; min-height:100%; transform:translate(-50%,-50%); z-index:-1;">
+    <source src="Programacion video michael jackson.mp4" type="video/mp4">
+    Tu navegador no soporta video.
+  </video>
+  <div style="position:absolute; inset:0; background:rgba(0,0,0,0.45);"></div>
+  <div style="position:relative; height:100%; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center;">
+    <h1 style="font-size:4em; margin:0; letter-spacing:2px;">Michael Jackson</h1>
+    <p style="font-size:1.2em; margin-top:10px;">El Rey del Pop que cambió la historia</p>
+    <div style="margin-top:18px;">
+      <a href="#pagina-principal" style="background:#ffd700; color:#000; padding:12px 18px; border-radius:25px; text-decoration:none; font-weight:bold; margin-right:10px;">Ir a Página</a>
+      <a href="#infografia" style="background:transparent; border:2px solid #ffd700; color:#ffd700; padding:12px 18px; border-radius:25px; text-decoration:none; font-weight:bold;">Ver Infografía</a>
+    </div>
+  </div>
+</header>
+
+<nav>
+  <a href="#inicio">Inicio</a>
+  <a href="#pagina-principal">Página Principal</a>
+  <a href="#infografia">Infografía</a>
+  <a href="#logros">Logros</a>
+</nav>
+
+<section id="pagina-principal">
+  <h2>Página Principal</h2>
+  <p><strong>Párrafo sobre el cliente</strong></p>
+  <p>Michael Jackson es un artista muy importante en la historia de la música. Es cantante, bailarín y compositor, y muchas personas en todo el mundo disfrutan de sus canciones. Comenzó a cantar desde niño con sus hermanos en The Jackson 5 y con el tiempo se convirtió en una gran estrella como solista. Sus álbumes, como <em>Thriller</em> y <em>Bad</em>, son muy populares y sus coreografías, especialmente el <em>moonwalk</em>, llaman mucho la atención. Michael también es conocido por sus videos musicales creativos y por su estilo único. Su música sigue siendo escuchada y admirada por personas de todas las edades.</p>
+
+  <p><strong>Texto 1</strong></p>
+  <p>Michael Jackson es un ícono musical activo que sigue creando, explorando y redefiniendo el sonido global. Visionario incansable, une música, danza y tecnología para inspirar generaciones y marcar el pulso cultural del presente.</p>
+
+  <p><strong>Texto 2</strong></p>
+  <p>Su legado vive en la innovación constante y en un mensaje de unidad. Michael conecta con el mundo actual a través del arte, impulsando creatividad, conciencia social y emoción auténtica que trasciende fronteras.</p>
+
+  <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Michael_Jackson_Dangerous_World_Tour_1992.jpg" alt="Michael Jackson en concierto">
+  <br>
+  <a class="volver" href="#inicio">⬆ Volver al inicio</a>
+</section>
+
+<section id="infografia">
+  <h2>Biografía</h2>
+  <p>Michael Jackson es un cantante, compositor y bailarín estadounidense que se mantiene como una de las figuras más importantes e influyentes de la música popular. Nace el 29 de agosto de 1958 en Gary, Indiana, dentro de una familia numerosa donde la música siempre está presente. Desde muy pequeño demuestra un talento especial para cantar y bailar, por lo que comienza su carrera siendo solo un niño junto a sus hermanos en el grupo The Jackson 5.</p>
+
+  <p>Gracias a su carisma y a su poderosa voz, el grupo alcanza rápidamente el éxito y se convierte en uno de los más populares de la década de 1970. Con el paso del tiempo, Michael decide desarrollar su carrera como solista y logra destacarse de manera extraordinaria. En los años 80 lanza álbumes que marcan la historia de la música, como <em>Off the Wall</em>, <em>Thriller</em> y <em>Bad</em>.</p>
+
+  <p><em>Thriller</em> se convierte en el álbum más vendido de todos los tiempos. Michael no solo destaca por su música, sino también por su forma de bailar. Movimientos como el <em>moonwalk</em> se vuelven famosos y son imitados por millones de personas. Además, transforma los videos musicales en verdaderas historias llenas de creatividad, efectos especiales y coreografías impactantes.</p>
+
+  <p>A lo largo de su carrera gana numerosos premios, incluidos varios premios Grammy, y participa en causas benéficas ayudando a comunidades necesitadas. Hoy, Michael Jackson sigue siendo un símbolo de talento, innovación y pasión por el arte, y para millones de personas es una leyenda viva de la música.</p>
+
+  <img src="https://upload.wikimedia.org/wikipedia/en/5/55/Michael_Jackson_-_Thriller.png" alt="Álbum Thriller">
+  <br>
+  <a class="volver" href="#inicio">⬆ Volver al inicio</a>
+</section>
+
+<section id="logros">
+  <h2>Logros e Influencia</h2>
+  <ul>
+    <li>👑 Es conocido mundialmente como el <strong>Rey del Pop</strong>.</li>
+    <li>💿 Su álbum <em>Thriller</em> es el más vendido de la historia de la música.</li>
+    <li>🏆 Ganó numerosos premios importantes, incluidos varios premios Grammy.</li>
+    <li>🌍 Realizó giras internacionales muy exitosas, llenando estadios en muchos países.</li>
+  </ul>
+
+  <p>Michael Jackson tiene una enorme influencia en la música y el baile. Su estilo inspira a cantantes y bailarines de distintas generaciones, y movimientos como el <em>moonwalk</em> se volvieron parte de la cultura popular. En su discografía destacan álbumes como <em>Off the Wall</em>, <em>Thriller</em>, <em>Bad</em> y <em>Dangerous</em>, cuyas canciones siguen siendo escuchadas y disfrutadas por millones de personas en todo el mundo.</p>
+
+  <h3>🎬 Video icónico</h3>
+  <iframe width="560" height="315" src="https://www.youtube.com/embed/sOnqjkJTMaA" title="Thriller" frameborder="0" allowfullscreen></iframe>
+  <br>
+  <a class="volver" href="#inicio">⬆ Volver al inicio</a>
+</section>
+
+<footer>
+  <p>Proyecto escolar ✨ Michael Jackson</p>
+</footer>
+
+</body>
+</html>
