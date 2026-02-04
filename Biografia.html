@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Tienda Escolar - Michael Jackson</title>
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      margin: 0;
+      background: linear-gradient(135deg, #111, #444);
+      color: #fff;
+    }
+    header {
+      background: url('https://upload.wikimedia.org/wikipedia/commons/2/22/Michael_Jackson_1988.jpg') center/cover no-repeat;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 3em;
+      margin: 0;
+      text-shadow: 2px 2px 6px black;
+    }
+    header p {
+      font-size: 1.2em;
+      text-shadow: 1px 1px 4px black;
+    }
+    nav {
+      background: #000;
+      padding: 15px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+    }
+    nav a {
+      color: #ffd700;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1.1em;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #fff;
+    }
+    section {
+      padding: 30px;
+      background: rgba(0,0,0,0.7);
+      margin: 25px;
+      border-radius: 15px;
+      box-shadow: 0 0 15px rgba(255,215,0,0.4);
+      animation: fadeIn 1.2s ease;
+    }
+    h2 {
+      color: #ffd700;
+      font-size: 2em;
+    }
+    img {
+      max-width: 100%;
+      border-radius: 12px;
+      margin-top: 15px;
+      box-shadow: 0 0 10px black;
+    }
+    ul li {
+      margin: 8px 0;
+    }
+    iframe {
+      margin-top: 15px;
+      border-radius: 12px;
+      box-shadow: 0 0 15px black;
+    }
+    .volver {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 10px 20px;
+      background: #ffd700;
+      color: #000;
+      text-decoration: none;
+      border-radius: 25px;
+      font-weight: bold;
+      transition: transform 0.3s, background 0.3s;
+    }
+    .volver:hover {
+      background: #fff;
+      transform: scale(1.05);
+    }
+    footer {
+      background: #000;
+      color: #aaa;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+<header id="inicio" style="height:70vh; position:relative; overflow:hidden;">
+  <video autoplay muted loop playsinline style="position:absolute; top:50%; left:50%; min-width:100%; min-height:100%; transform:translate(-50%,-50%); z-index:-1;">
+    <source src="Programacion video michael jackson.mp4" type="video/mp4">
+  </video>
+  <div style="position:absolute; inset:0; background:rgba(0,0,0,0.45);"></div>
+  <div style="position:relative; height:100%; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center;">
+    <h1 style="font-size:4em; margin:0; letter-spacing:2px;">Michael Jackson</h1>
+    <p style="font-size:1.2em; margin-top:10px;">El Rey del Pop que cambió la historia</p>
+    <div s
+
+<nav>
+  <a href="#inicio">Inicio</a>
+  <a href="#pagina-principal">Página Principal</a>
+  <a href="#infografia">Infografía</a>
+  <a href="#logros">Logros</a>
+</nav>
+
+<section id="pagina-principal">
+  <h2>Página Principal</h2>
+  <p>Michael Jackson fue uno de los artistas más influyentes del mundo. Revolucionó la música, el baile y los videoclips, dejando un legado que aún vive.</p>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Michael_Jackson_Dangerous_World_Tour_1992.jpg" alt="Michael Jackson en concierto">
+  <br>
+  <a class="volver" href="#inicio">⬆ Volver al inicio</a>
+</section>
+
+<section id="infografia">
+  <h2>Infografía</h2>
+  <ul>
+    <li>🎵 Rey del Pop</li>
+    <li>🕺 Creador del moonwalk</li>
+    <li>💿 Thriller: álbum más vendido</li>
+    <li>🌍 Ícono mundial</li>
+  </ul>
+  <img src="https://upload.wikimedia.org/wikipedia/en/5/55/Michael_Jackson_-_Thriller.png" alt="Álbum Thriller">
+  <br>
+  <a class="volver" href="#inicio">⬆ Volver al inicio</a>
+</section>
+
+<section id="logros">
+  <h2>Logros</h2>
+  <ul>
+    <li>🏆 13 premios Grammy</li>
+    <li>📀 Más de 750 millones de discos vendidos</li>
+    <li>⭐ Artista más premiado de la historia</li>
+  </ul>
+
+  <h3>🎬 Video icónico</h3>
+  <iframe width="560" height="315" src="https://www.youtube.com/embed/sOnqjkJTMaA" title="Thriller" frameborder="0" allowfullscreen></iframe>
+  <br>
+  <a class="volver" href="#inicio">⬆ Volver al inicio</a>
+</section>
+
+<footer>
+  <p>Proyecto escolar ✨ Michael Jackson</p>
+</footer>
+
+</body>
+</html>
+
